@@ -3,9 +3,1010 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Maguette-Gueye-Monportfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!--Google Fronts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com"crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+
 </head>
-<body>
-    
+<body class="bg-gray-50">
+    <!--HEADER/NAVIGATION-->
+    <header class="fixed w-full top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!--Logo/Nom-->
+            <div class="text-2xl font-bold text-gray-800">
+                <a href="#accueil">MAGUETTE<span class="text-blue-600"></span></a>
+            </div>
+            <!--Menu Desktop-->
+            <div class="hidden md:flex space-x-8">
+                <div class="hidden md:flex space-x-8">
+                    <a href="#"onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"class="text-gray-700 hover:text-blue-600 transition duration-300">Accueil</a>
+                    <a href="#apropos"onclick="document.getElement-getElement-byld('apropos').scrollntoView({behavior:'smooth',block:'start'});return false;" class="text-gray-700 hover:text-blue-600 transition duration-300">Apropos</a>
+                    <a href="#formation"onclick="document.getElement-getElement-byld('formation').scrollntoView({behavior:'smooth',block:'start'});return false;" class="text-gray-700 hover:text-blue-600 transition duration-300">Formation</a>
+                    <a href="#experience"onclick="document.getElement-getElement-byld('expériences').scrollntoView({behavior:'smooth',block:'start'});return false;" class="text-gray-700 hover:text-blue-600 transition duration-300">Experiences</a>
+                    <a href="#compétences"onclick="document.getElement-getElement-byld('compétences').scrollntoView({behavior:'smooth',block:'start'});return false;" class="text-gray-700 hover:text-blue-600 transition duration-300">Compétences</a>
+                    <a href="#Projets"onclick="document.getElement-getElement-byld('projets').scrollntoView({behavior:'smooth',block:'start'});return false;" class="text-gray-700 hover:text-blue-600 transition duration-300">projets</a>
+                    <a href="#contact"onclick="document.getElement-getElement-byld('contact').scrollntoView({behavior:'smooth',block:'start'});return false;" class="text-gray-700 hover:text-blue-600 transition duration-300">Contact</a>
+                </div>
+                </div> 
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars tex-2xl"></i>
+                </button>
+               </div>
+               <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#accueil" class="block py-2 text-gray-700 hover:text-blue-600 transition duration-300">Accueil</a> 
+                <a href="#apropos" class="block py-2 text-gray-700 hover:text-blue-600 transition duration-300">A propos</a> 
+                <a href="#formation" class="block py-2 text-gray-700 hover:text-blue-600 transition duration-300">Formation</a> 
+                <a href="#compétences" class="block py-2 text-gray-700 hover:text-blue-600 transition duration-300">Compétences</a> 
+                <a href="#projets" class="block py-2 text-gray-700 hover:text-blue-600 transition duration-300">Projets</a> 
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600 transition duration-300">Contact</a> 
+               </div>
+        </nav>
+    </header>
+    <!--SECTION HERO / PRESENTATION-->
+    <section id="#accueil" class="scrooll-mt-20 min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <!--Texte de présentation-->
+                <div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-4">
+                        Bonjour,je suis<br><span class="text-blue-600">Maguette Gueye</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-600 mb-6">
+                        Développeur web & Applications
+                    </p>
+                    <p class="text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                        Passionnée par le developpement web et la création d'application, je treansforme des idées en solutions digitales.
+                    </p>
+                    <div class="flex gap-4 justify-center md:justify-start">
+                        <a href="#projets" class="bg-blue-600 text-white px-6py-3 rounded-lg hover:bg-blue-700 transition duration-300">Voir mes projets</a>
+                        <a href="#contact" class="border-2border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-600 hover:text-white transition duration-300">Me contacter</a>
+                    </div>
+                </div>
+                <!-- image -->
+                 <div class="md:w-1/2 flex justify-center">
+                    <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl border-4 border-blue-500">
+                        <img src="Ma photo.jpeg" alt="Ma photo" class="w-full h-full object-cover">
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </section> 
+    <!-- SECTION A PROPOS -->
+       <section id="apropos" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <H2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    A propos de <span class="text-blue-600">moi</span>
+                </H2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 rounded-lg overflow-hidden shadow-2xl">
+                            <img src="Ma photo.jpeg" alt="Ma photo" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-4 -rigth-4 w-64 h-64 bg-blue-100 rounded-lg -z-10"></div>
+                    </div>
+                </div>
+                <div class="md:w-2/3">
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-user-graduate text-blue-600 mr-3"></i>
+                            Qui suis-je ?
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Etudiante en 2ᵉ année de Génie Informatique à l'Univers Professionnelle (UNIPRO) de Dakar,
+                            je combine passion et compétence dans le developpement web et la création d'application.
+                            Fort d'une maitrise pratique en Java, Python, HTML/CSS - tailwindcss et JavaScript,ainsi qu'une expérience
+                            en bases de données et réseaux, je transforme des concepts techniques en solutions concrétes et performantes.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed mt-4">
+                            Mes projets - allant de sites e-commerce(Fruity) à des applications interactives - 
+                            témoignent de ma capacité à livrer des résultats tangibles.Rigoureux, créatif et constamment
+                            en veille technologique, je suis prêt à relever de nouveaux défis et à contribuer au succès de projets ambitieux.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-blue-600 mr-3"></i>
+                            <span class="text-gray-700"><strong>Localisation:</strong> Dakar, Sénégal</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-graduation-cap text-blue-600 mr-3"></i>
+                            <span class="text-gray-700"><strong>Formation:</strong>Génie Informatique</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-university text-blue-600 mr-3"></i>
+                            <span class="text-gray-700"><strong>Établissement:</strong>UNIPRO</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-calendar-alt text-blue-600 mr-3"></i>
+                            <span class="text-gray-700"><strong>Année:</strong>2ᵉ année</span>
+                        </div>
+                    </div>
+                    <div class="mb-8">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-heart text-blue-600 mr-3"></i>
+                            Centres d'intérêt
+                        </h4>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-medium">
+                                <i class="fas fa-dumbbell mr-2"></i>Sport
+                            </span>
+                            <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-medium">
+                                <i class="fas fa-laptop-code mr-2"></i>technologie  
+                            </span>
+                            <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-medium">
+                                <i class="fas fa-code mr-2"></i>Développement
+                            </span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">2+</div>
+                            <div class="text-gray-600 text-sm">Années d'études</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">5+</div>
+                            <div class="text-gray-600 text-sm">Projets réalisés</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-2">8+</div>
+                            <div class="text-gray-600 text-sm">technologies</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </section>
+     <!--SECTION FORMATION-->
+     <section id="formation" class="py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Ma <span class="text-blue-600">Formation</span>  
+                </h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4">Mon parcours académiques et mes certifications</p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white rounded-lg shadow-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 -rigth-0 w-40 h-40 bg-blue-100 rounded-full -mr-20 -mt-20"></div>
+                    <div class="relative">
+                        <div class="inline-block bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                            En cours - 2025 - 2026
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">
+                            Génie Informatique
+                        </h3>
+                        <div class="flex items-center text-gray-600 mb-2">
+                            <i class="fas fa-university text-blue-600 mr-2"></i>
+                            <span class="font-semibold">Univers Professionnelle (UNIPRO), Dakar</span>
+                        </div>
+                        <div class="flex items-center text-gray-600 mb-6">
+                            <i class="fas fa-graduation-cap text-blue-600 mr-2"></i>
+                            <span>2ᵉ année</span>
+                   </div>
+                        <div class="border-t border-gray-200 my-6"></div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4">
+                            <i class="fas fa-check-circle text-blue-600 mr-2"></i>
+                            compétences acquises
+                        </h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-code text-blue-600 mr-3 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-700">Programmation</h5>
+                                    <p class="text-gray-600 text-sm">Java, Python, JavaScript, HTML/CSS- tailwindcss</p>
+                                    </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-database text-blue-600 mr-3 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-700">Bases de données</h5>
+                                    <p class="text-gray-600 text-sm">Conception et gestion de BDD</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-network-wired text-blue-600 mr-3 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-700">Réseaux</h5>
+                                    <p class="text-gray-600 text-sm">Réseaux et télécommunications</p>
+                                </div>
+                                   </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-laptop-code text-blue-600 mr-3 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-700">Développement Web</h5>
+                                    <p class="text-gray-600 text-sm">Frontend, WordPress, CMS</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-project-diagram text-blue-600 mr-3 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-700">Algorithmique</h5>
+                                    <p class="text-gray-600 text-sm">Logique et résolution de problémes</p>
+                                </div>
+                                  </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-server text-blue-600 mr-3 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-700">Systémes</h5>
+                                    <p class="text-gray-600 text-sm">Systémes d'exploitation, virtualisation</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-t border-gray-200 my-6"></div>
+                        <h4 class="text-xl font-semibold text-gray-800 mb-4">
+                            <i class="fas fa-tools text-blue-600 mr-2"></i>
+                            Outils maîtrisés
+                        </h4>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fab fa-wordpress mr-1"></i>Wordpress</span>
+                                <span class="bg-blue-100 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fas fa-file-word mr-1"></i> Word
+                            </span>
+                            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fas fa-file-excel mr-1"></i> Excel
+                            </span>
+                            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fas fa-file-powerpoint mr-1"></i> PowerPoint
+                                </span>
+                            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fab fa-git-alt mr-1"></i> Git & GitHub
+                            </span>
+                            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fas fa-code mr-1"></i> VSCode
+                            </span>
+                            <span class="bg-blue-100 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fas fa-code mr-1"></i> Eclipse
+                            </span>
+                            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-medium">
+                                <i class="fas fa-terminal mr-1"></i> 
+                                code::blocks
+                              </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION EXPERIENCES PROFESSIONNELLES -->
+    <section id="experiences" class="scrooll-mt-20 py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                        Mes <span class="text-blue-600">Expériences</span>
+                    </h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                    <p class="text-gray-600 mt-4">Mon parcours professionnelle et mes stages</p>
+                </div>
+                <div class="max-w-4xl mx-auto">
+                    <div class="relative pl-8 pb-12 border-l-4 border-blue-600">
+                        <div class="absolute -left-3 top-0 w-6 h-6 bg-blue-600 rounded-full border-4 border-white shadow "></div>
+                        <div class="inline-block bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                             <i class="fas fa-circle text-green-500  mr-1 text-xs"></i> En cours
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition duration-300">
+                            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                                <div>
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-1">
+                                        Stagaire Développeur
+                                    </h3>
+                                    <div class="flex items-center text-blue-600 font-semibold">
+                                        <i class="fas fa-building mr-2"></i>
+                                        <span>TGI</span>
+                                    </div>
+                                </div>
+                                <div class="text-gray-600 mt-2 md:mt-0">
+                                    <i class="fas fa-calendar-alt mr-2"></i>
+                                    Février 2026 - En cours
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Développement d'une application d'authentification compléte permettant la gestion
+                                sécurisée des utilisateurs.Participations à toutes les phases du projet,de la Conception 
+                                à la mise en œuvre, en appliquant les connaissances acquises en programmation et bases de données. 
+                            </p>
+                            <div class="mb-3">
+                                <h4 class="text-sm font-semibold text-gray-700 mb-2">
+                                    <i class="fas fa-code text-blue-600 mr-2"></i>Technologies utilisées :
+                                      </h4>
+                                <div class="flex flex-wrap gap-2">
+                                     <span class="bg-green-100 text-gray-700 px-3 py-1 rounded-md text-sm">Java</span>
+                                     <span class="bg-green-100 text-gray-700 px-3 py-1 rounded-md text-sm">Python</span>
+                                     <span class="bg-green-100 text-gray-700 px-3 py-1 rounded-md text-sm">HTML/CSS</span>
+                                     <span class="bg-green-100 text-gray-700 px-3 py-1 rounded-md text-sm">Base de données</span>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-semibold text-gray-700 mb-2">
+                                    <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                                </h4>
+                                <ul class="space-y-1">
+                                    <li class="text-gray-600 text-sm flex items-start">
+                                          <i class="fas fa-chevron-right text-blue-600 mr-2 mt-1 text-xs"></i>
+                                        <span>Développement du systéme d'authentification sécurisée</span>
+                                    </li>
+                                    <li class="text-gray-600 text-sm flex items-start">
+                                        <i class="fas fa-chevron-right text-blue-600 mr-2 mt-1 text-xs"></i>
+                                        <span>Gestion des utilisateurs et des permissions</span>
+                                    </li>
+                                    <li class="text-gray-600 text-sm flex items-start">
+                                        <i class="fas fa-chevron-right text-blue-600 mr-2 mt-1 text-xs"></i>
+                                        <span>Mise en pratique des concepts de sécurité</span>
+                                         </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-8 pb-12 border-l-4 border-gray-300">
+                        <div class="absolute -left-3 top-0 w-6 h-6 bg-gray-400 rounded-full border-4 border-white shadow"></div>
+                        <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition duration-300">
+                            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                                <div>
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-1">
+                                        Stagaire Développeur Web  
+                                    </h3>
+                                    <div class="flex items-center text-blue-600 font-semibold">
+                                        <i class="fas fa-building mr-2"></i>
+                                        <span>Keopstech</span>
+                                    </div>
+                                </div>
+                                <div class="text-gray-600 mt-2 md:mt-0">
+                                    <i class="fas fa-calendar-alt mr-2"></i>
+                                    Juillet - Août 2025
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                            Formation intensive au développement web avec WordPress et initiation à Python. 
+                            Réalisation de projets concrets incluant la création de sites web professionnels 
+                            et l'apprentissage des bonnes pratiques du développement.
+                            </p>
+                             <div class="mb-3">
+                                <h4 class="text-sm font-semibold text-gray-700 mb-2">
+                                    <i class="fas fa-code text-blue-600 mr-2"></i>Technologies utilisées:
+                                </h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-md text-sm">WordPress</span>
+                                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-md text-sm">Python</span>
+                                    <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-md text-sm">HTML/CSS</span>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-semibold text-gray-700 mb-2">
+                                    <i class="fas fa-check-circle text-green-600 mr-2"></i>Réalisations clés :
+                                </h4>
+                                <ul class="space-y-1">
+                                    <li class="text-gray-600 text-sm flex items-start">
+                                        <i class="fas fa-chevron-right text-blue-600 mr-2 mt-1 text-xs"></i>
+                                        <span>Création d'un CV professionnel sur WordPress</span>
+                                         </li>
+                                    <li class="text-gray-600 text-sm flex items-start">
+                                        <i class="fas fa-chevron-right text-blue-600 mr-2 mt-1 text-xs"></i>
+                                        <span>Développement du site Bleu Marine Animations</span>
+                                    </li>
+                                    <li class="text-gray-600 text-sm flex items-start">
+                                        <i class="fas fa-chevron-right text-blue-600 mr-2 mt-1 text-xs"></i>
+                                        <span>Apprentissage des bases de Python</span>
+                                         </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SECTION COMPETENCES -->
+         <section id="compétences" class="scrooll-mt-20 py-20 bg-gradient-to-br from-blue-50 to to-indigo-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-800 md-4">
+                        Mes<span class="text-blue-600">compétences</span>
+                    </h2>
+                    <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                    <p class="text-gray-600 mt-4">Technologies et outils que je maitrise</p>
+                </div>
+                <div class="max-w-6xl mx-auto">
+                    <div class="mb-12">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                            <i class="fas fa-code text-blue-600 mr-3"></i>Langages de programmation
+                        </h3>
+                        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5gap-6">
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fasb fa-java text-red-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">java</h4>
+                            </div>
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fab fa-python text-blue-500"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">python</h4>
+                            </div>
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fab fa-html5 text-orange-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">HTML5</h4>
+                            </div>
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fab fa-css3-alt text-blue-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">CSS3</h4>
+                            </div>
+                                                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fab fa-js text-yellow-500"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">JavaScript</h4>
+                            </div>
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fab fa-node-js text-green-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800"> Node.js</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-12">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                                                     <i class="fas fa fa-tools text-blue-600 mr-3"></i>
+                            Outils & Technologies   
+                        </h3>
+                        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                            <!-- Wordpress -->
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fab fa-wordpress text-blue-500"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">WordPress</h4>
+                            </div>
+                            <!-- Git -->
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                                <div class="text-5xl mb-3">
+                                    <i class="fa-git-alt text-orange-600"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">Git</h4>
+                            </div>
+                            <!-- GITHUB -->
+                            <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                               <div class="text-5xl mb-3">
+                                <i class="fab fa-github text-gray-800"></i>
+                                </div>
+                                <h4 class="font-semibold text-gray-800">GitHub</h4>
+                         </div>
+                           <!-- VSCode -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                            <div class="text-5xl mb-3">
+                                <i class="fas fa-code text-blue-600"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">VSCode</h4>
+                        </div>
+
+                        <!-- Eclipse -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                            <div class="text-5xl mb-3">
+                                <i class="fas fa-laptop-code text-purple-600"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Eclipse</h4>
+                        </div>
+
+                        <!-- Code::Blocks -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                            <div class="text-5xl mb-3">
+                                <i class="fas fa-terminal text-gray-700"></i>
+                    </div>
+                     <h4 class="font-semibold text-gray-800">Code::Blocks</h4>
+                        </div>
+
+                        <!-- Excel -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                            <div class="text-5xl mb-3">
+                                <i class="fas fa-file-excel text-green-600"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Excel</h4>
+                        </div>
+
+                        <!-- PowerPoint -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                            <div class="text-5xl mb-3">
+                                <i class="fas fa-file-powerpoint text-red-600"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">PowerPoint</h4>
+                        </div>
+                        <!-- Word -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300 text-center">
+                            <div class="text-5xl mb-3">
+                                <i class="fas fa-file-word text-blue-700"></i>
+                            </div>
+                            <h4 class="font-semibold text-gray-800">Word</h4>
+                        </div>
+                        </div>
+                    </div>
+                    <!-- Concepts & Domaines -->
+                     <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                        <i class="fas fa-brain text-blue-600 mr-3"></i>
+                        Concepts & Domaines
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Algorithmique -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-project-diagram text-blue-600 text-3xl mr-3"></i>
+                                <h4 class="font-semibold text-gray-800 text-lg">Algorithmique</h4>
+                            </div>
+                            <p class="text-gray-600 text-sm">Logique et résolution de problèmes</p>
+                        </div>
+
+                        <!-- Base de données -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-database text-blue-600 text-3xl mr-3"></i>
+                                <h4 class="font-semibold text-gray-800 text-lg">Bases de données</h4>
+                            </div>
+                            <p class="text-gray-600 text-sm">Conception et gestion de BDD</p>
+                        </div>
+                         <!-- Réseaux -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-network-wired text-blue-600 text-3xl mr-3"></i>
+                                <h4 class="font-semibold text-gray-800 text-lg">Réseaux</h4>
+                            </div>
+                            <p class="text-gray-600 text-sm">Réseaux et télécommunications</p>
+                        </div>
+
+                        <!-- Frontend -->
+                        <div class="bg-white rounded-lg p-6 shadow-lg hover:shadow-xl transition duration-300">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-laptop-code text-blue-600 text-3xl mr-3"></i>
+                                <h4 class="font-semibold text-gray-800 text-lg">Frontend</h4>
+                            </div>
+                            <p class="text-gray-600 text-sm">Développement d'interfaces web</p>
+                        </div>
+                         </div>
+                </div>
+                </div>
+            </div>
+         </section>
+         <!-- SECTION PROJETS-->
+           <section id="projets" class="scroll-mt-20 py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <!-- Titre de la section -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Mes <span class="text-blue-600">Projets</span>
+                </h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4">Découvrez quelques-uns de mes projets récents</p>
+            </div>
+
+            <!-- Grille de projets -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                
+                <!-- Projet 1 : Fruity -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <!-- Image du projet -->
+                    <div class="h-48 overflow-hidden bg-gradient-to-br from-orange-100 to-yellow-100">
+                        <img src="fruity.jpeg" alt="FRUITY & SARL" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Contenu -->
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">FRUITY</h3>
+                        
+                        <p class="text-gray-600 mb-4">
+                            Site web d'une entreprise sénégalais avec système de commande en ligne et livraison à domicile. 
+                            Présentation des jus naturelles (Maldives,tonga,Rome,Sine Saloum ect...) avec menu interactif.
+                        </p>
+
+                        <!-- Technologies -->
+                        <div class="mb-4">
+                            <h4 class="text-sm font-semibold text-gray-700 mb-2">Technologies :</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-xs font-medium">HTML</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-medium">CSS</span>
+                                <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-medium">JavaScript</span>
+                            </div>
+                        </div>
+
+                        <!-- Fonctionnalités -->
+                        <div class="mb-4">
+                            <h4 class="text-sm font-semibold text-gray-700 mb-2">Fonctionnalités :</h4>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Menu interactif avec photos</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Système de commande en ligne</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Livraison à domicile</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Badge -->
+                        <div class="inline-block bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold">
+                            <i class="fas fa-utensils mr-1"></i> Site E-commerce
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 : Bleu Marine Animations -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <!-- Image du projet -->
+                    <div class="h-48 overflow-hidden bg-gradient-to-br from-blue-100 to-indigo-100">
+                        <img src="animation.jpeg" alt="Bleu Marine Animations" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Contenu -->
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Bleu Marine Animations</h3>
+                        
+                        <p class="text-gray-600 mb-4">
+                            Site vitrine professionnel pour une entreprise d'animation événementielle dans le Finistère. 
+                            Présentation des services (mariages, DJ, animations Noël, spectacles cabaret).
+                        </p>
+
+                        <!-- Technologies -->
+                        <div class="mb-4">
+                            <h4 class="text-sm font-semibold text-gray-700 mb-2">Technologies :</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-medium">WordPress</span>
+                            </div>
+                        </div>
+
+                        <!-- Fonctionnalités -->
+                        <div class="mb-4">
+                            <h4 class="text-sm font-semibold text-gray-700 mb-2">Fonctionnalités :</h4>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Présentation des services</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Galerie photos événements</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Formulaire de contact</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Badge -->
+                        <div class="inline-block bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-xs font-semibold">
+                            <i class="fas fa-music mr-1"></i> Site Vitrine
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 : Outils Mathématiques -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+                    <!-- Image du projet -->
+                    <div class="h-48 overflow-hidden bg-gradient-to-br from-green-100 to-teal-100">
+                        <img src="calculatrice.jpeg" alt="Outils Mathématiques" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Contenu -->
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Outils Mathématiques</h3>
+                        
+                        <p class="text-gray-600 mb-4">
+                            Collection d'applications web interactives pour le calcul mathématique. 
+                            Inclut une calculatrice, calcul de factorielle, vérification de nombres premiers et jeu de hasard.
+                        </p>
+
+                        <!-- Technologies -->
+                        <div class="mb-4">
+                            <h4 class="text-sm font-semibold text-gray-700 mb-2">Technologies :</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-xs font-medium">HTML</span>
+                                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-medium">CSS</span>
+                                <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-medium">JavaScript</span>
+                            </div>
+                        </div>
+
+                        <!-- Fonctionnalités -->
+                        <div class="mb-4">
+                            <h4 class="text-sm font-semibold text-gray-700 mb-2">Fonctionnalités :</h4>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Calculatrice interactive</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Calcul de factorielle</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Vérification nombres premiers</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-600 mr-2 mt-1 text-xs"></i>
+                                    <span>Jeu de hasard</span>
+                                </li>
+                            </ul>outils
+                        </div>
+
+                        <!-- Badge -->
+                        <div class="inline-block bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
+                            <i class="fas fa-calculator mr-1"></i> Application Web
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECTION CONTACT -->
+      <section id="contact" class="scroll-mt-20 py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div class="container mx-auto px-6">
+            <!-- Titre de la section -->
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Me <span class="text-blue-600">Contacter</span>
+                </h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+                <p class="text-gray-600 mt-4">N'hésitez pas à me contacter pour toute collaboration ou opportunité</p>
+            </div>
+
+            <div class="max-w-5xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    
+                    <!-- Coordonnées -->
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                            <i class="fas fa-address-card text-blue-600 mr-3"></i>
+                            Mes Coordonnées
+                        </h3>
+
+                        <!-- Email -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 mb-4 hover:shadow-xl transition duration-300">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 rounded-full p-4 mr-4">
+                                    <i class="fas fa-envelope text-blue-600 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-700 mb-1">Email</h4>
+                                    <a href="mailto:adamandiayecisse0@gmail.com" class="text-blue-600 hover:text-blue-700 transition duration-300">
+                                        mg7984992@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 mb-4 hover:shadow-xl transition duration-300">
+                            <div class="flex items-center">
+                                <div class="bg-green-100 rounded-full p-4 mr-4">
+                                    <i class="fab fa-whatsapp text-green-600 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-700 mb-1">WhatsApp</h4>
+                                    <a href="https://wa.me/221772205023" target="_blank" class="text-green-600 hover:text-green-700 transition duration-300">
+                                        +221 77 220 50 23
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Localisation -->
+                        <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition duration-300">
+                            <div class="flex items-center">
+                                <div class="bg-red-100 rounded-full p-4 mr-4">
+                                    <i class="fas fa-map-marker-alt text-red-600 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-700 mb-1">Localisation</h4>
+                                    <p class="text-gray-600">Dakar, Sénégal</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Réseaux sociaux -->
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                            <i class="fas fa-share-alt text-blue-600 mr-3"></i>
+                            Mes Réseaux Sociaux
+                        </h3>
+
+                        <div class="bg-white rounded-lg shadow-lg p-8">
+                            <p class="text-gray-600 mb-6 text-center">Suivez-moi sur mes réseaux sociaux pour rester connecté !</p>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <!-- Instagram -->
+                                <a href="https://instagram.com/magui_chou12" target="_blank" class="bg-gradient-to-br from-purple-500 to-pink-500 text-white rounded-lg p-6 text-center hover:shadow-xl transform hover:scale-105 transition duration-300">
+                                    <i class="fab fa-instagram text-4xl mb-3"></i>
+                                    <p class="font-semibold">Instagram</p>
+                                    <p class="text-sm opacity-90">@magui_chou12</p>
+                                </a>
+
+                                <!-- Snapchat -->
+                                <a href="https://snapchat.com/add/maguiichou3128 get="_blank" class="bg-yellow-400 text-gray-800 rounded-lg p-6 text-center hover:shadow-xl transform hover:scale-105 transition duration-300">
+                                    <i class="fab fa-snapchat text-4xl mb-3"></i>
+                                    <p class="font-semibold">Snapchat</p>
+                                    <p class="text-sm opacity-90">maguiichou3128</p>
+                                </a>__
+
+                                <!-- X (Twitter) -->
+                                <a href="https://twitter.com/@maguette_g15832" target="_blank" class="bg-black text-white rounded-lg p-6 text-center hover:shadow-xl transform hover:scale-105 transition duration-300">
+                                    <i class="fab fa-x-twitter text-4xl mb-3"></i>
+                                    <p class="font-semibold">X (Twitter)</p>
+                                    <p class="text-sm opacity-90">@maguette_g15832</p>
+                                </a>
+
+                                <!-- WhatsApp -->
+                                <a href="https://wa.me/221772205023" target="_blank" class="bg-green-500 text-white rounded-lg p-6 text-center hover:shadow-xl transform hover:scale-105 transition duration-300">
+                                    <i class="fab fa-whatsapp text-4xl mb-3"></i>
+                                    <p class="font-semibold">WhatsApp</p>
+                                    <p class="text-sm opacity-90">Discuter</p>
+                                </a>
+                            </div>
+
+                            <!-- CTA Email -->
+                            <div class="mt-8 text-center">
+                                <a href="mailto:adamandiayecisse0@gmail.com" class="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                                    <i class="fas fa-paper-plane mr-2"></i>
+                                    Envoyez-moi un email
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Message de disponibilité -->
+                <div class="mt-12 bg-white rounded-lg shadow-lg p-8 text-center">
+                    <div class="inline-block bg-green-100 text-green-700 px-4 py-2 rounded-full mb-4">
+                        <i class="fas fa-circle text-green-500 mr-2 text-xs animate-pulse"></i>
+                        Disponible pour des opportunités
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                        Prêt à collaborer sur votre prochain projet !
+                    </h3>
+                    <p class="text-gray-600 max-w-2xl mx-auto">
+                        Je suis ouvert aux stages, projets freelance et opportunités de collaboration. 
+                        N'hésitez pas à me contacter pour discuter de vos besoins en développement web et applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- Partie JavaScript pour le menu mobile  -->
+      <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click',() => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const mobileLinks=mobileMenu.querySelectorALL('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click',() => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+      </script>
+      <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <!-- Contenu principal du footer -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                
+                <!-- À propos -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">
+                        Maguette<span class="text-blue-500">.</span>
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Étudiant en Génie Informatique passionné par le développement web et la création d'applications innovantes.
+                    </p>
+                    <div class="flex items-center text-gray-400">
+                        <i class="fas fa-map-marker-alt mr-2 text-blue-500"></i>
+                        <span>Dakar, Sénégal</span>
+                    </div>
+                </div>
+
+                <!-- Liens rapides -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="#accueil" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="text-gray-400 hover:text-blue-500 transition duration-300 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2"></i>
+                                Accueil
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#apropos" onclick="document.getElementById('apropos').scrollIntoView({behavior: 'smooth', block: 'start'}); return false;" class="text-gray-400 hover:text-blue-500 transition duration-300 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2"></i>
+                                À propos
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#projets" onclick="document.getElementById('projets').scrollIntoView({behavior: 'smooth', block: 'start'}); return false;" class="text-gray-400 hover:text-blue-500 transition duration-300 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2"></i>
+                                Projets
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth', block: 'start'}); return false;" class="text-gray-400 hover:text-blue-500 transition duration-300 flex items-center">
+                                <i class="fas fa-chevron-right text-xs mr-2"></i>
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Réseaux sociaux -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Restons Connectés</h4>
+                    
+                    <!-- Email -->
+                    <a href="mailto:mg7984992@gmail.com" class="text-gray-400 hover:text-blue-500 transition duration-300 flex items-center mb-3">
+                        <i class="fas fa-envelope mr-3 text-blue-500"></i>
+                        <span class="text-sm">mg7984992@gmail.com</span>
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/221772205023" target="_blank" class="text-gray-400 hover:text-green-500 transition duration-300 flex items-center mb-4">
+                        <i class="fab fa-whatsapp mr-3 text-green-500"></i>
+                        <span class="text-sm">+221 77 220 50 23</span>
+                    </a>
+
+                    <!-- Réseaux sociaux -->
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://instagram.com/magui_chou12" target="_blank" class="bg-gray-800 hover:bg-gradient-to-br hover:from-purple-500 hover:to-pink-500 w-10 h-10 rounded-full flex items-center justify-center transition duration-300 transform hover:scale-110">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://snapchat.com/add/maguiichou3128" target="_blank" class="bg-gray-800 hover:bg-yellow-400 w-10 h-10 rounded-full flex items-center justify-center transition duration-300 transform hover:scale-110">
+                            <i class="fab fa-snapchat"></i>
+                        </a>
+                        <a href="https://twitter.com/ada_vj11" target="_blank" class="bg-gray-800 hover:bg-black w-10 h-10 rounded-full flex items-center justify-center transition duration-300 transform hover:scale-110">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="https://wa.me/221772205023" target="_blank" class="bg-gray-800 hover:bg-green-500 w-10 h-10 rounded-full flex items-center justify-center transition duration-300 transform hover:scale-110">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Séparateur -->
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <!-- Copyright -->
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                        &copy; 2026 <span class="text-blue-500 font-semibold">Maguette Gueye</span>. Tous droits réservés.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+         
+                               
+
 </body>
 </html>
